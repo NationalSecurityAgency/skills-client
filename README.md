@@ -9,8 +9,7 @@
 
 SkillTree is an innovative approach to implementing application training. SkillTree's ``skills-client-js`` project facilitates rapid integration with the SkillTree service.
 
-To learn about the SkillTree platform please visit our [Official Documentation](https://skilltreeplatform.dev/).
-These pages provide in-depth guidance on the installation, usage and contribution.
+To learn more about the SkillTree platform, please visit our [Official Documentation](https://skilltreeplatform.dev/). These pages provide in-depth guidance on installation and usage.
 
 ## Workflow Status
 
