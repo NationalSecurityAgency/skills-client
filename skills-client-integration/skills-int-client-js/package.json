@@ -17,7 +17,7 @@
     "author": "SkillTree Team",
     "dependencies": {
         "@skilltree/skills-client-js": "3.6.5",
-        "axios": "1.20.0",
+        "axios": "1.22.0",
         "bootstrap": "5.3.8",
         "jquery": "4.0.0"
     },
